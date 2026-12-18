@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "question": "What does NIST SP 800-53r5 control AC-2 require for account management?",
+    "expected_filename": "NIST.SP.800-53r5.pdf",
+    "expected_keywords": ["AC-2", "Account Management", "organization-defined"]
+  },
+  {
+    "id": 2,
+    "question": "In NIST SP 800-53r5, what is the purpose of control AU-2 regarding event logging?",
+    "expected_filename": "NIST.SP.800-53r5.pdf",
+    "expected_keywords": ["AU-2", "Event Logging", "auditable"]
+  },
+  {
+    "id": 3,
+    "question": "How does NIST SP 800-53r5 define the Principle of Least Privilege in AC-6?",
+    "expected_filename": "NIST.SP.800-53r5.pdf",
+    "expected_keywords": ["AC-6", "Least Privilege", "authorized"]
+  },
+  {
+    "id": 4,
+    "question": "What are the requirements of NIST SP 800-53r5 control IA-2 for identification and authentication of organizational users?",
+    "expected_filename": "NIST.SP.800-53r5.pdf",
+    "expected_keywords": ["IA-2", "organizational users", "multifactor"]
+  },
+  {
+    "id": 5,
+    "question": "What does NIST SP 800-53r5 control SC-7 require for boundary protection?",
+    "expected_filename": "NIST.SP.800-53r5.pdf",
+    "expected_keywords": ["SC-7", "Boundary Protection", "communications"]
+  },
+  {
+    "id": 6,
+    "question": "In NIST SP 800-53r5, what does control SI-2 specify for flaw remediation?",
+    "expected_filename": "NIST.SP.800-53r5.pdf",
+    "expected_keywords": ["SI-2", "Flaw Remediation", "patches"]
+  },
+  {
+    "id": 7,
+    "question": "What is the role of control CM-2 in NIST SP 800-53r5 configuration management?",
+    "expected_filename": "NIST.SP.800-53r5.pdf",
+    "expected_keywords": ["CM-2", "Baseline Configuration", "current"]
+  },
+  {
+    "id": 8,
+    "question": "What are the three Authenticator Assurance Levels (AALs) defined in NIST SP 800-63B?",
+    "expected_filename": "NIST.SP.800-63b.pdf",
+    "expected_keywords": ["AAL1", "AAL2", "AAL3"]
+  },
+  {
+    "id": 9,
+    "question": "In NIST SP 800-63B, what is the minimum length required for memorized secrets?",
+    "expected_filename": "NIST.SP.800-63b.pdf",
+    "expected_keywords": ["memorized secret", "8 characters", "length"]
+  },
+  {
+    "id": 10,
+    "question": "Why does NIST SP 800-63B recommend against periodic password rotation without evidence of compromise?",
+    "expected_filename": "NIST.SP.800-63b.pdf",
+    "expected_keywords": ["arbitrary", "rotation", "compromise"]
+  },
+  {
+    "id": 11,
+    "question": "What does NIST SP 800-63B require when checking memorized secrets against a list of commonly used or compromised passwords?",
+    "expected_filename": "NIST.SP.800-63b.pdf",
+    "expected_keywords": ["compromised", "dictionary", "memorized"]
+  },
+  {
+    "id": 12,
+    "question": "In NIST SP 800-63B, what is required for AAL3 authentication regarding hardware-based authenticators?",
+    "expected_filename": "NIST.SP.800-63b.pdf",
+    "expected_keywords": ["AAL3", "hardware", "verifier impersonation"]
+  },
+  {
+    "id": 13,
+    "question": "What are the reauthentication time limits for AAL2 sessions in NIST SP 800-63B?",
+    "expected_filename": "NIST.SP.800-63b.pdf",
+    "expected_keywords": ["AAL2", "12 hours", "30 minutes"]
+  },
+  {
+    "id": 14,
+    "question": "How does NIST SP 800-63B classify look-up secrets and out-of-band authenticators?",
+    "expected_filename": "NIST.SP.800-63b.pdf",
+    "expected_keywords": ["out-of-band", "look-up", "authenticator"]
+  },
+  {
+    "id": 15,
+    "question": "What is the scope of NIST SP 800-171r2 regarding Controlled Unclassified Information (CUI)?",
+    "expected_filename": "NIST.SP.800-171r2.pdf",
+    "expected_keywords": ["CUI", "Controlled Unclassified Information", "nonfederal"]
+  },
+  {
+    "id": 16,
+    "question": "How many security requirement families are defined in NIST SP 800-171r2?",
+    "expected_filename": "NIST.SP.800-171r2.pdf",
+    "expected_keywords": ["14", "families", "security requirements"]
+  },
+  {
+    "id": 17,
+    "question": "In NIST SP 800-171r2, what is the difference between basic and derived security requirements?",
+    "expected_filename": "NIST.SP.800-171r2.pdf",
+    "expected_keywords": ["basic", "derived", "FIPS 200"]
+  },
+  {
+    "id": 18,
+    "question": "What does NIST SP 800-171r2 requirement 3.1.11 specify for session termination?",
+    "expected_filename": "NIST.SP.800-171r2.pdf",
+    "expected_keywords": ["3.1.11", "session", "inactivity"]
+  },
+  {
+    "id": 19,
+    "question": "What does NIST SP 800-171r2 require for FIPS-validated cryptography when protecting CUI?",
+    "expected_filename": "NIST.SP.800-171r2.pdf",
+    "expected_keywords": ["FIPS-validated", "cryptography", "confidentiality"]
+  },
+  {
+    "id": 20,
+    "question": "In NIST SP 800-171r2, what is required by Media Protection requirement 3.8.3 before disposing of or reusing media?",
+    "expected_filename": "NIST.SP.800-171r2.pdf",
+    "expected_keywords": ["3.8.3", "sanitize", "media"]
+  },
+  {
+    "id": 21,
+    "question": "What does NIST SP 800-171r2 require for multifactor authentication in requirement 3.5.3?",
+    "expected_filename": "NIST.SP.800-171r2.pdf",
+    "expected_keywords": ["3.5.3", "multifactor", "privileged"]
+  },
+  {
+    "id": 22,
+    "question": "How does NIST SP 800-207 define Zero Trust Architecture (ZTA)?",
+    "expected_filename": "NIST.SP.800-207.pdf",
+    "expected_keywords": ["Zero Trust", "implicit trust", "per-session"]
+  },
+  {
+    "id": 23,
+    "question": "What are the two logical components of the Policy Decision Point (PDP) in NIST SP 800-207?",
+    "expected_filename": "NIST.SP.800-207.pdf",
+    "expected_keywords": ["Policy Engine", "Policy Administrator", "PDP"]
+  },
+  {
+    "id": 24,
+    "question": "In NIST SP 800-207, what is the role of the Policy Enforcement Point (PEP)?",
+    "expected_filename": "NIST.SP.800-207.pdf",
+    "expected_keywords": ["Policy Enforcement Point", "PEP", "connections"]
+  },
+  {
+    "id": 25,
+    "question": "What are the three deployment models for Zero Trust Architecture described in NIST SP 800-207?",
+    "expected_filename": "NIST.SP.800-207.pdf",
+    "expected_keywords": ["enhanced identity governance", "micro-segmentation", "software-defined perimeter"]
+  },
+  {
+    "id": 26,
+    "question": "In NIST SP 800-207, what is the difference between the control plane and the data plane?",
+    "expected_filename": "NIST.SP.800-207.pdf",
+    "expected_keywords": ["control plane", "data plane", "application"]
+  },
+  {
+    "id": 27,
+    "question": "What are the seven core tenets of Zero Trust in NIST SP 800-207?",
+    "expected_filename": "NIST.SP.800-207.pdf",
+    "expected_keywords": ["tenets", "resources", "authentication"]
+  },
+  {
+    "id": 28,
+    "question": "How does NIST SP 800-207 describe the trust algorithm used by the Policy Engine?",
+    "expected_filename": "NIST.SP.800-207.pdf",
+    "expected_keywords": ["trust algorithm", "Policy Engine", "risk"]
+  },
+  {
+    "id": 29,
+    "question": "What are the six core Functions of the NIST Cybersecurity Framework (CSF) 2.0 in NIST CSWP 29?",
+    "expected_filename": "NIST.CSWP.29.pdf",
+    "expected_keywords": ["Govern", "Identify", "Protect"]
+  },
+  {
+    "id": 30,
+    "question": "Why was the Govern (GV) function added in NIST CSF 2.0 (CSWP 29)?",
+    "expected_filename": "NIST.CSWP.29.pdf",
+    "expected_keywords": ["Govern", "strategy", "risk management"]
+  },
+  {
+    "id": 31,
+    "question": "What are CSF 2.0 Implementation Tiers in NIST CSWP 29?",
+    "expected_filename": "NIST.CSWP.29.pdf",
+    "expected_keywords": ["Tiers", "Partial", "Adaptive"]
+  },
+  {
+    "id": 32,
+    "question": "How does NIST CSWP 29 define a CSF Organizational Profile?",
+    "expected_filename": "NIST.CSWP.29.pdf",
+    "expected_keywords": ["Profile", "Current Profile", "Target Profile"]
+  },
+  {
+    "id": 33,
+    "question": "What is the relationship between CSF 2.0 Core, Categories, and Subcategories in NIST CSWP 29?",
+    "expected_filename": "NIST.CSWP.29.pdf",
+    "expected_keywords": ["Categories", "Subcategories", "outcomes"]
+  },
+  {
+    "id": 34,
+    "question": "How does NIST CSWP 29 address cybersecurity supply chain risk management (C-SCRM)?",
+    "expected_filename": "NIST.CSWP.29.pdf",
+    "expected_keywords": ["supply chain", "C-SCRM", "GV.SC"]
+  },
+  {
+    "id": 35,
+    "question": "What are the four steps for creating and using an Organizational Profile in NIST CSWP 29?",
+    "expected_filename": "NIST.CSWP.29.pdf",
+    "expected_keywords": ["Scope", "Gather", "Analyze"]
+  },
+  {
+    "id": 36,
+    "question": "In RFC 9110 (HTTP Semantics), what is the difference between safe and idempotent HTTP methods?",
+    "expected_filename": "rfc9110.txt",
+    "expected_keywords": ["safe", "idempotent", "read-only"]
+  },
+  {
+    "id": 37,
+    "question": "How does RFC 9110 define the semantics of the HTTP PUT method?",
+    "expected_filename": "rfc9110.txt",
+    "expected_keywords": ["PUT", "target resource", "replace"]
+  },
+  {
+    "id": 38,
+    "question": "In RFC 9110, what does HTTP status code 429 Too Many Requests indicate?",
+    "expected_filename": "rfc9110.txt",
+    "expected_keywords": ["429", "rate", "Retry-After"]
+  },
+  {
+    "id": 39,
+    "question": "How does RFC 9110 specify the use of ETag and If-None-Match for conditional requests?",
+    "expected_filename": "rfc9110.txt",
+    "expected_keywords": ["ETag", "If-None-Match", "304"]
+  },
+  {
+    "id": 40,
+    "question": "What is the purpose of the Vary header field in RFC 9110?",
+    "expected_filename": "rfc9110.txt",
+    "expected_keywords": ["Vary", "cache", "representation"]
+  },
+  {
+    "id": 41,
+    "question": "In RFC 9110, what is the difference between 401 Unauthorized and 403 Forbidden?",
+    "expected_filename": "rfc9110.txt",
+    "expected_keywords": ["401", "403", "WWW-Authenticate"]
+  },
+  {
+    "id": 42,
+    "question": "How does RFC 9110 define content negotiation and the Accept header?",
+    "expected_filename": "rfc9110.txt",
+    "expected_keywords": ["Accept", "content negotiation", "media type"]
+  },
+  {
+    "id": 43,
+    "question": "What major cryptographic changes were introduced in TLS 1.3 (RFC 8446) compared to TLS 1.2?",
+    "expected_filename": "rfc8446.txt",
+    "expected_keywords": ["1-RTT", "forward secrecy", "RSA"]
+  },
+  {
+    "id": 44,
+    "question": "In RFC 8446 (TLS 1.3), how does 0-RTT early data work and what is its replay risk?",
+    "expected_filename": "rfc8446.txt",
+    "expected_keywords": ["0-RTT", "early_data", "replay"]
+  },
+  {
+    "id": 45,
+    "question": "What are the five AEAD cipher suites defined in RFC 8446 for TLS 1.3?",
+    "expected_filename": "rfc8446.txt",
+    "expected_keywords": ["TLS_AES_128_GCM_SHA256", "TLS_AES_256_GCM_SHA384", "TLS_CHACHA20_POLY1305_SHA256"]
+  },
+  {
+    "id": 46,
+    "question": "In RFC 8446, what is the purpose of the KeyUpdate handshake message?",
+    "expected_filename": "rfc8446.txt",
+    "expected_keywords": ["KeyUpdate", "traffic keys", "post-handshake"]
+  },
+  {
+    "id": 47,
+    "question": "How does RFC 8446 handle session resumption using Pre-Shared Keys (PSK)?",
+    "expected_filename": "rfc8446.txt",
+    "expected_keywords": ["PSK", "NewSessionTicket", "resumption"]
+  },
+  {
+    "id": 48,
+    "question": "In RFC 8446, what messages are encrypted during the TLS 1.3 handshake?",
+    "expected_filename": "rfc8446.txt",
+    "expected_keywords": ["ServerHello", "EncryptedExtensions", "Certificate"]
+  },
+  {
+    "id": 49,
+    "question": "What are the three parts of a JSON Web Token (JWT) in JWS Compact Serialization according to RFC 7519?",
+    "expected_filename": "rfc7519.txt",
+    "expected_keywords": ["Header", "Payload", "Signature"]
+  },
+  {
+    "id": 50,
+    "question": "In RFC 7519, what are the standard registered claim names for issuer, subject, and expiration time?",
+    "expected_filename": "rfc7519.txt",
+    "expected_keywords": ["iss", "sub", "exp"]
+  },
+  {
+    "id": 51,
+    "question": "How does RFC 7519 define the 'nbf' (Not Before) and 'iat' (Issued At) claims?",
+    "expected_filename": "rfc7519.txt",
+    "expected_keywords": ["nbf", "iat", "NumericDate"]
+  },
+  {
+    "id": 52,
+    "question": "What is the purpose of the 'jti' (JWT ID) claim in RFC 7519?",
+    "expected_filename": "rfc7519.txt",
+    "expected_keywords": ["jti", "unique identifier", "replayed"]
+  },
+  {
+    "id": 53,
+    "question": "In RFC 7519, what does the 'alg' header parameter value 'none' signify for Unsecured JWTs?",
+    "expected_filename": "rfc7519.txt",
+    "expected_keywords": ["alg", "none", "Unsecured JWT"]
+  },
+  {
+    "id": 54,
+    "question": "How does RFC 7519 require JWTs to be validated regarding the 'aud' (Audience) claim?",
+    "expected_filename": "rfc7519.txt",
+    "expected_keywords": ["aud", "Audience", "reject"]
+  },
+  {
+    "id": 55,
+    "question": "What are the four roles defined in the OAuth 2.0 Authorization Framework (RFC 6749)?",
+    "expected_filename": "rfc6749.txt",
+    "expected_keywords": ["resource owner", "resource server", "authorization server"]
+  },
+  {
+    "id": 56,
+    "question": "In RFC 6749, what are the four grant types defined by OAuth 2.0?",
+    "expected_filename": "rfc6749.txt",
+    "expected_keywords": ["authorization code", "implicit", "client credentials"]
+  },
+  {
+    "id": 57,
+    "question": "How does the OAuth 2.0 Authorization Code grant flow work in RFC 6749?",
+    "expected_filename": "rfc6749.txt",
+    "expected_keywords": ["authorization code", "redirect_uri", "token endpoint"]
+  },
+  {
+    "id": 58,
+    "question": "In RFC 6749, what is the purpose of the 'state' parameter in an authorization request?",
+    "expected_filename": "rfc6749.txt",
+    "expected_keywords": ["state", "cross-site request forgery", "CSRF"]
+  },
+  {
+    "id": 59,
+    "question": "What is the difference between confidential and public clients in RFC 6749?",
+    "expected_filename": "rfc6749.txt",
+    "expected_keywords": ["confidential", "public", "credentials"]
+  },
+  {
+    "id": 60,
+    "question": "In RFC 6749, how are refresh tokens used to obtain new access tokens?",
+    "expected_filename": "rfc6749.txt",
+    "expected_keywords": ["refresh_token", "grant_type", "access token"]
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "400_tokens:vector": {
+    "label": "400_tokens",
+    "mode": "vector",
+    "top_k": 3,
+    "total_questions": 60,
+    "top1_accuracy": 80.0,
+    "top3_accuracy": 95.0,
+    "mrr_at_3": 0.8694,
+    "avg_latency_ms": 63.41
+  },
+  "400_tokens:keyword": {
+    "label": "400_tokens",
+    "mode": "keyword",
+    "top_k": 3,
+    "total_questions": 60,
+    "top1_accuracy": 28.33,
+    "top3_accuracy": 28.33,
+    "mrr_at_3": 0.2833,
+    "avg_latency_ms": 0.92
+  },
+  "200_tokens:vector": {
+    "label": "200_tokens",
+    "mode": "vector",
+    "top_k": 3,
+    "total_questions": 60,
+    "top1_accuracy": 73.33,
+    "top3_accuracy": 91.67,
+    "mrr_at_3": 0.8111,
+    "avg_latency_ms": 71.0
+  },
+  "200_tokens:keyword": {
+    "label": "200_tokens",
+    "mode": "keyword",
+    "top_k": 3,
+    "total_questions": 60,
+    "top1_accuracy": 15.0,
+    "top3_accuracy": 15.0,
+    "mrr_at_3": 0.15,
+    "avg_latency_ms": 0.98
+  },
+  "800_tokens:vector": {
+    "label": "800_tokens",
+    "mode": "vector",
+    "top_k": 3,
+    "total_questions": 60,
+    "top1_accuracy": 76.67,
+    "top3_accuracy": 95.0,
+    "mrr_at_3": 0.8583,
+    "avg_latency_ms": 55.62
+  },
+  "800_tokens:keyword": {
+    "label": "800_tokens",
+    "mode": "keyword",
+    "top_k": 3,
+    "total_questions": 60,
+    "top1_accuracy": 33.33,
+    "top3_accuracy": 33.33,
+    "mrr_at_3": 0.3333,
+    "avg_latency_ms": 0.51
+  }
+}

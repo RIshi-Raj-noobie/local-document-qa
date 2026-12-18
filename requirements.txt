@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+psycopg[binary]
+pgvector
+pypdf
+tiktoken
+httpx
+pyjwt
+passlib[bcrypt]
+pytest
