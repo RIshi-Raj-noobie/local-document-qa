@@ -8,6 +8,16 @@ A local-first Retrieval-Augmented Generation (RAG) API with role-based access co
 - **Database:** PostgreSQL 16 with `pgvector` for dense cosine similarity search and `tsvector` + GIN indexes for keyword search, combined via Reciprocal Rank Fusion (RRF) in `hybrid` mode.
 - **Embeddings & LLM:** Local Ollama instance running `nomic-embed-text` (768-dim embeddings) and `llama3.2:3b` (answer generation).
 - **Orchestration:** Docker Compose (`db`, `ollama`, `api`).
+```mermaid
+flowchart LR
+    A[Client Request + JWT] --> B[FastAPI /query]
+    B --> C{JWT Role Check<br/>public / admin}
+    C --> D[PostgreSQL<br/>Pre-Filter: access_role = ANY]
+    D --> E[pgvector HNSW / tsvector GIN<br/>Top-K Chunks]
+    E --> F[Ollama llama3.2:3b<br/>Grounded Prompt]
+    F --> G[Cited Answer + Latency<br/>filename, p. X]
+```
+
 
 ## Quickstart
 
